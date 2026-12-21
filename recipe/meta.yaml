@@ -3,7 +3,7 @@
 
 package:
   name: r-ppclust
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f14d55f4ea0aee9469769d02ccabdda42973e501c234708c71e8b212115030d3
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
